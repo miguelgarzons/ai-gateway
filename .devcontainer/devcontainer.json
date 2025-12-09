@@ -1,0 +1,21 @@
+{
+  "name": "Django Dev Container",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "ai-gateway",
+  "workspaceFolder": "/app",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "eamodio.gitlens"
+      ]
+    }
+  },
+
+  "forwardPorts": [8000],
+
+  "remoteUser": "root"
+}

@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  ai-gateway:
+    build:
+      context: ..  # El contexto debe ser la raíz del proyecto
+      dockerfile: .devcontainer/Dockerfile
+    container_name: ai-gateway
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ..:/app  # Montar la raíz del proyecto, no .devcontainer
+    restart: unless-stopped
